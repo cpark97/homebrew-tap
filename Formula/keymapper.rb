@@ -1,7 +1,7 @@
 class Keymapper < Formula
   desc "Cross-platform context-aware keyremapper"
   homepage "https://github.com/houmain/keymapper"
-  url "https://github.com/houmain/keymapper.git", tag: "5.8.1", revision: "3c30c151cb7648a0e196b6c06ef1725cb8b0b2e0"
+  url "https://github.com/houmain/keymapper.git", tag: "5.8.2", revision: "3bd707a9d2712643163a6be8e5b6b30a1ca160a1"
   license "GPL-3.0-only"
 
   depends_on "cmake" => :build
